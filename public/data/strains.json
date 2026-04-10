@@ -1,0 +1,72 @@
+[
+  {
+    "id": "isabela-future",
+    "name": "Isabela",
+    "type": "Hybrid",
+    "thc": "23%",
+    "flavor": "Tropical, Mango",
+    "effects": "Energetic, Focus",
+    "image": "/assets/strains/isabela.png",
+    "description": "Our flagship Isabela Sativa. The tropical heart of Puerto Rico."
+  },
+  {
+    "id": "soulshine",
+    "name": "Soulshine",
+    "type": "Sativa",
+    "thc": "22%",
+    "flavor": "Citrus, Golden",
+    "effects": "Uplifting, Bright",
+    "image": "/assets/strains/soulshine.png",
+    "description": "Pure sunshine captured in every bud."
+  },
+  {
+    "id": "pink-runtz",
+    "name": "Pink Runtz",
+    "type": "Hybrid",
+    "thc": "25%",
+    "flavor": "Candy, Berry",
+    "effects": "Relaxing, Euphoric",
+    "image": "/assets/strains/pink_runtz.png",
+    "description": "Sweet candy notes with an intense body high."
+  },
+  {
+    "id": "kush-cake",
+    "name": "Kush Cake",
+    "type": "Indica",
+    "thc": "27%",
+    "flavor": "Earthy, Mint",
+    "effects": "Deep Sleep",
+    "image": "/assets/strains/kush_cake.png",
+    "description": "Dense, frosty, and incredibly powerful."
+  },
+  {
+    "id": "permanent-marker",
+    "name": "Permanent Marker",
+    "type": "Indica",
+    "thc": "28%",
+    "flavor": "Pungent, Fuel",
+    "effects": "Couch-lock, Euphoria",
+    "image": "/assets/strains/permanent_marker.png",
+    "description": "Intense dark tones with heavy-hitting potency."
+  },
+  {
+    "id": "dosi-dos",
+    "name": "Dosi Dos",
+    "type": "Indica",
+    "thc": "26%",
+    "flavor": "Lime, Pine",
+    "effects": "Relaxed, Calm",
+    "image": "/assets/strains/dosi_dos.png",
+    "description": "Lime green buds dripping in resin."
+  },
+  {
+    "id": "purple-fire",
+    "name": "Purple Fire",
+    "type": "Indica Lean",
+    "thc": "24%",
+    "flavor": "Grape, Spicy",
+    "effects": "Warmth, Relax",
+    "image": "/assets/strains/purple_fire.png",
+    "description": "A fiery mix of purple hues and orange stigmas."
+  }
+]

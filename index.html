@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FUTURE | Puerto Rico Cannabis Dispensary</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Welcome to the FUTURE. Experience the best cannabis in Puerto Rico. Featuring our exclusive Future Series flowers. Modern atmosphere, premium quality." />
+    
+    <!-- Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' *;">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/index.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Google Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  </head>
+  <body>
+    <div class="compliance-banner" data-i18n="compliance-top">ESTABLECIMIENTO AUTORIZADO POR EL DEPARTAMENTO DE SALUD DE PUERTO RICO</div>
+    <div class="cursor-follower"></div>
+
+    <!-- Age Gate -->
+    <div id="age-gate" class="age-gate">
+      <div class="age-gate-content">
+        <img src="/assets/logo.png" alt="FUTURE Logo" />
+        <h2 data-i18n="age-title">Bienvenidos al Futuro</h2>
+        <p data-i18n="age-desc">Debes ser mayor de 21 años para ingresar a la experiencia premium de Future Health Dispensary.</p>
+         <div class="age-gate-buttons" style="display: flex; flex-direction: column; gap: 1rem; align-items: center; margin-top: 1.5rem;">
+            <button id="age-verify" class="btn-premium" data-i18n="age-yes">Tengo 21+</button>
+            <button id="age-fail" class="btn-premium" style="border-color: #666; color: #666;" data-i18n="age-no">Soy menor</button>
+            <p style="font-size: 0.6rem; color: #555; margin-top: 1rem; max-width: 400px;" data-i18n="tc-accept">Al navegar este sitio, usted acepta nuestra política de privacidad y términos de servicio bajo las leyes de Puerto Rico.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="logo-container">
+        <a href="/"><img src="/assets/logo.png" alt="FUTURE LOGO" /></a>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#featured" class="nav-link" data-i18n="nav-featured">Destacados</a></li>
+          <li><a href="#strains" class="nav-link" data-i18n="nav-collection">Colección</a></li>
+          <li><a href="#offers" class="nav-link" data-i18n="nav-offers">Ofertas</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions" style="display: flex; align-items: center; gap: 1.5rem;">
+        <select id="lang-switch" class="lang-picker" style="background: transparent; border: 1px solid rgba(255,255,255,0.1); color: white; padding: 5px; border-radius: 4px; cursor: pointer;">
+          <option value="es">ES</option>
+          <option value="en">EN</option>
+        </select>
+        <a href="https://share.google/CLn8vsnEk7MePG0qb" target="_blank" class="btn-premium" style="padding: 0.5rem 1.5rem; margin: 0; text-decoration: none;" data-i18n="nav-find">Visítanos</a>
+      </div>
+    </header>
+
+    <div id="app">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+          <span class="hero-tag reveal" data-i18n="hero-tag">Haciendo la Historia</span>
+          <h1 class="reveal"><span class="filled">FUTURE HEALTH</span><br>DISPENSARY</h1>
+          <button class="btn-premium reveal" data-i18n="hero-btn">Explorar Flores</button>
+        </div>
+      </section>
+
+      <!-- Featured Isabela Section -->
+      <section id="featured" class="featured-nano">
+        <div class="nano-image-box reveal">
+            <div class="nano-bg-circle"></div>
+            <img src="/assets/strains/isabela.png" alt="Isabela Nano Series strain bud macro" />
+        </div>
+        <div class="nano-info reveal">
+            <span class="hero-tag" data-i18n="feat-tag">ISABELA FUTURE SERIES</span>
+            <h2><span style="color: var(--primary-green)">ISABELA</span></h2>
+            <p data-i18n="feat-desc">Nuestra exclusiva Isabela Hybrid, parte de la serie limitada Future. Experimenta los terpenos frutales más puros de Puerto Rico. Elevación energética, claridad mental y suavidad inigualable.</p>
+            <div class="strain-card-meta" style="margin-top: 2rem;">
+                <span data-i18n="feat-type">HÍBRIDA</span>
+                <span>23% THC</span>
+                <span data-i18n="feat-origin">CULTIVO LOCAL</span>
+            </div>
+            <button class="btn-premium" data-i18n="feat-btn">Ver Detalles</button>
+        </div>
+      </section>
+
+      <!-- Strains Swiper -->
+      <section id="strains" class="strains-section">
+        <div class="section-header reveal">
+          <div class="section-title">
+            <span class="hero-tag" data-i18n="coll-tag">El Dispensario</span>
+            <h2 data-i18n="coll-title">Nuestra Colección</h2>
+          </div>
+          <div class="section-nav">
+            <!-- Navigation buttons will be initialized by Swiper -->
+          </div>
+        </div>
+        
+        <div class="swiper mySwiper reveal" style="background: transparent;">
+          <div class="swiper-wrapper" id="strains-container">
+            <!-- Strains will be injected here via JavaScript from strains.json -->
+            <div class="swiper-slide loading" data-i18n="coll-loading">Cargando el futuro...</div>
+          </div>
+          <!-- Navigation Arrows -->
+          <div class="swiper-button-next" style="color: var(--primary-green); transform: scale(0.7);"></div>
+          <div class="swiper-button-prev" style="color: var(--primary-green); transform: scale(0.7);"></div>
+        </div>
+      </section>
+
+      <!-- Offers Section -->
+      <section id="offers" class="offers-section reveal" style="padding: 10rem 5%; background: var(--bg-dark);">
+        <div class="section-header" style="text-align: center; margin-bottom: 5rem;">
+            <h2 data-i18n="offers-title" style="color: var(--primary-green)">Ofertas Especiales</h2>
+        </div>
+        
+        <div class="offers-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 3rem; max-width: 1400px; margin: 0 auto;">
+            <!-- Offer 1 -->
+            <div class="offer-card" style="background: var(--panel-glass); border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); transition: var(--transition-smooth);">
+                <img src="/assets/offers/pebbles.png" alt="Future Pebbles Pop" style="width: 100%; height: auto; display: block; filter: brightness(0.9);" />
+                <div style="padding: 2.5rem; text-align: center;">
+                    <h3 style="color: #ff69b4; margin-bottom: 0.5rem; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px;">Future Pebbles (POP)</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; letter-spacing: 1px;" data-i18n="offer1-desc">Calidad estelar a precio de otro mundo.</p>
+                </div>
+            </div>
+            
+            <!-- Offer 2 -->
+            <div class="offer-card" style="background: var(--panel-glass); border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); transition: var(--transition-smooth);">
+                <img src="/assets/offers/series.png" alt="Future Series Pricing" style="width: 100%; height: auto; display: block; filter: brightness(0.9);" />
+                <div style="padding: 2.5rem; text-align: center;">
+                    <h3 style="color: var(--primary-green); margin-bottom: 0.5rem; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px;">Future Series Stock</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; letter-spacing: 1px;" data-i18n="offer2-desc">Explora todas nuestras series exclusivas.</p>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- About / Experience Section -->
+      <section id="about" class="experience-section">
+        <!-- More content can go here -->
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer" style="padding: 4rem 5% 2rem; text-align: center; border-top: 1px solid var(--panel-glass); background: #000;">
+        <img src="/assets/logo.png" alt="FUTURE" style="height: 60px; margin-bottom: 2rem; opacity: 0.8;" />
+        <p style="color: var(--text-white); font-size: 0.8rem; letter-spacing: 2px; margin-bottom: 0.5rem; text-transform: uppercase;" data-i18n="footer-rights">Nos reservamos los derechos de admisión</p>
+        <p style="color: var(--text-muted); font-size: 0.6rem; letter-spacing: 2px; margin-bottom: 2rem;">© 2026 FUTURE HEALTH DISPENSARY | PUERTO RICO</p>
+        
+        <div class="legal-links" style="margin-bottom: 3rem;">
+            <a href="#" data-i18n="legal-terms">Términos y Condiciones</a>
+            <a href="#" data-i18n="legal-privacy">Política de Privacidad</a>
+        </div>
+
+        <!-- Legal Grid -->
+        <div class="legal-grid" style="text-align: left; margin-bottom: 3rem;">
+            <div class="legal-box">
+                <h4 data-i18n="legal-license" style="font-size: 0.7rem; color: #fff; margin-bottom: 1rem; font-family: var(--font-heading);">Información de Licencia</h4>
+                <p style="font-size: 0.65rem; color: #666; line-height: 1.6;">FUTURE HEALTH DISPENSARY<br>
+                Licencia de Dispensario: CM-2023-502<br>
+                Licencia de Ocupación: 1319102-0017<br>
+                Puerto Rico Department of Health - Medical Cannabis Division</p>
+            </div>
+            <div class="legal-box">
+                <h4 data-i18n="legal-warnings-titles" style="font-size: 0.7rem; color: #fff; margin-bottom: 1rem; font-family: var(--font-heading);">Advertencias Legales</h4>
+                <div class="warning-box">
+                    <span class="warning-item" data-i18n="warn-authorized">Solo para uso medicinal por pacientes autorizados.</span>
+                    <span class="warning-item" data-i18n="warn-pregnancy">El uso de cannabis durante el embarazo o la lactancia puede ser perjudicial.</span>
+                    <span class="warning-item" data-i18n="warn-children">Mantener fuera del alcance de los niños.</span>
+                    <span class="warning-item" data-i18n="warn-driving">No opere vehículos de motor o maquinaria pesada mientras esté bajo los efectos del cannabis.</span>
+                    <span class="warning-item" style="color: #fff; border-top: 1px solid #333; padding-top: 0.5rem; margin-top: 0.5rem; font-size: 0.6rem;" data-i18n="warn-controlled">SUSTANCIA CONTROLADA - Federalmente Ilegal en los EE.UU.</span>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.05);">
+            <p style="color: var(--primary-green); font-size: 0.55rem; letter-spacing: 3px; text-transform: uppercase;" data-i18n="footer-created">Creado Por Arcano Intelligence</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
